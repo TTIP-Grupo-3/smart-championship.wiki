@@ -1,5 +1,3 @@
-# Prueba de concepto
-
 ### Objetivo acordado con el docente:
 Cargar la información necesaria en la base de datos por medio de un script para poder mostrar el torneo. Poder visualizar la información de los partidos del torneo.
 
