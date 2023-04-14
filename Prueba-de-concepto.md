@@ -23,3 +23,4 @@ Las clases principales del modelo son:
 * MatchTeam
 
 ### Caso de uso:
+* El simpatizante ingresa en la aplicación y visualiza la información actual del torneo
