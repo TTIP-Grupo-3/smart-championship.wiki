@@ -25,6 +25,7 @@ El administrador ingresa con su usuario y contraseña, navega a la pantalla "Ins
 
 ### Detalle de los cambios
 -se agrego pantalla de registrar usuario lider
+
 -se agrego pantalla de reservación 
 -se agrego pantalla de envío de comprobante 
 -se agrego pantalla de selección de torneos a inscripciones
