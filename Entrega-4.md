@@ -8,6 +8,9 @@ El usuario puede ver el avance de un partido en tiempo real sobre la fase de eli
 ### Supervisar un partido (Modificado)
 se organizo la información necesaria para que el veedor supervise el partido
 
+### Dar inicio a un torneo (Modificado)
+El administrador ingresa con su usuario y contraseña, y presiona el botón "INCIAR" , aparece una pop up donde solicita que cargues las fechas de los partidos previamente
+
 ### Crear equipo (Nuevo)
 El lider del equipo ingresa con su usuario y contraseña, y crea su primer equipo
 
@@ -17,8 +20,6 @@ Estando logueado presiona sobre el botón "inscribirse a un torneo" y luego sele
 ### Visualizar estado de inscripciones (Nuevo)
 Estando logueado al presionar sobre el botón "Mis Inscripciones" donde podrá ver el estado y consultar por el detalle de la misma
 
-### Dar inicio a un torneo (Modificado)
-El administrador ingresa con su usuario y contraseña, y presiona el botón "INCIAR" , aparece una pop up donde solicita que cargues las fechas de los partidos previamente
 
 ### Gestionar inscripciones (Nuevo)
 El administrador ingresa con su usuario y contraseña, navega a la pantalla "Inscripciones" presionando el botón "INSCRIPCIONES" de uno de los torneos listados, visualiza las inscripciones del torneo que seleccionó, donde puede elegir entre ver las pendientes y las que ya revisó 
